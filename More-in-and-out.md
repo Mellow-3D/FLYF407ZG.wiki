@@ -1,1 +1,1 @@
-![](F:\不可\3D打印主板\教程\1.PNG)
+![](https://github.com/FLYmaker/FLYF407ZG/blob/master/picture/Pin%20diagram.png)
